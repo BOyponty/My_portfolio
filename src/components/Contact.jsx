@@ -8,9 +8,9 @@ import { translations } from '../data/translations';
 import cvFile from '../assets/documents/cv-leon-fadou.pdf';
 
 const EMAIL = 'leon.koffifadou2000@gmail.com';
-const WHATSAPP = 'https://wa.me/2290145000000'; // à adapter avec le vrai numéro
-const LINKEDIN = 'https://www.linkedin.com/in/fc3a9-leon-fadou';
-const GITHUB = 'https://github.com/Oppynt';
+const WHATSAPP = 'https://wa.me/22966055741';
+const LINKEDIN = 'https://www.linkedin.com/in/léon-fadou/';
+const GITHUB = 'https://github.com/BOyponty';
 
 export default function Contact() {
   const { lang } = useLang();
@@ -49,15 +49,15 @@ export default function Contact() {
       <div className="contact__cards">
         <a href={WHATSAPP} target="_blank" rel="noreferrer" className="contact__card">
           <FiPhone /> <span>WhatsApp</span>
-          <small>06 05 57 41</small>
+          <small>+229 66 05 57 41</small>
         </a>
         <a href={LINKEDIN} target="_blank" rel="noreferrer" className="contact__card">
           <FiLinkedin /> <span>LinkedIn</span>
-          <small>linkedin.com/in/fc3a9-leon-fadou</small>
+          <small>linkedin.com/in/léon-fadou</small>
         </a>
         <a href={GITHUB} target="_blank" rel="noreferrer" className="contact__card">
           <FiGithub /> <span>GitHub</span>
-          <small>github.com/Oppynt</small>
+          <small>github.com/BOyponty</small>
         </a>
       </div>
     </section>

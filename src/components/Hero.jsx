@@ -27,7 +27,7 @@ export default function Hero() {
               {t.downloadCv} <FiDownload />
             </a>
             <a
-              href="https://github.com/Oppynt"
+              href="https://github.com/BOyponty"
               target="_blank"
               rel="noreferrer"
               aria-label="GitHub"
@@ -36,7 +36,7 @@ export default function Hero() {
               <FiGithub />
             </a>
             <a
-              href="https://www.linkedin.com/in/fc3a9-leon-fadou"
+              href="https://www.linkedin.com/in/léon-fadou/"
               target="_blank"
               rel="noreferrer"
               aria-label="LinkedIn"
