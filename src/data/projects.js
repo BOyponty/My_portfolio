@@ -177,25 +177,25 @@ export const projects = [
         id: 'recettes',
         number: '07',
         color: '#EF476F',
-        title: { fr: 'Gestion de recettes', en: 'Recipe Management' },
+        title: { fr: 'gestion des oeuvres', en: 'Recipe Management' },
         subtitle: {
-            fr: 'Application de gestion de recettes avec Laravel',
+            fr: 'Application de gestion de oeuvres avec Laravel',
             en: 'Recipe management application with Laravel',
         },
         need: {
-            fr: 'Organiser des recettes, leurs ingrédients et leurs étapes dans une base centralisée.',
-            en: 'Organize recipes, their ingredients and steps in a centralized database.',
+            fr: 'Organiser des oeuvres, leurs cartels et leurs certificats et leurs étapes dans une base centralisée.',
+            en: 'organize the oeuvres, their labels and certificates and their steps in a centralized database.',
         },
         built: {
             fr: [
-                'Modèle relationnel recettes / ingrédients / étapes.',
+                'Modèle relationnel oeuvres / cartels / certificats / étapes.',
                 'Formulaires dynamiques d’ajout et d’édition.',
-                'Affichage public des recettes.',
+                'Affichage public des oeuvres.',
             ],
             en: [
-                'Relational model recipes / ingredients / steps.',
+                'Relational model oeuvres / labels / certificates / steps.',
                 'Dynamic add and edit forms.',
-                'Public recipe display.',
+                'Public oeuvre display.',
             ],
         },
         tech: ['Laravel', 'PHP', 'MySQL'],
@@ -229,6 +229,180 @@ export const projects = [
         },
         tech: ['C', 'Raylib'],
         link: null,
+        code: null,
+    },
+    {
+        id: 'leon-shop',
+        number: '09',
+        color: '#FF9F1C',
+        title: { fr: 'Site e-commerce WordPress', en: 'WordPress E-commerce Website' },
+        subtitle: {
+            fr: 'Boutique en ligne conçue avec WordPress',
+            en: 'Online store built with WordPress',
+        },
+        need: {
+            fr: 'Créer une présence en ligne dédiée au commerce et faciliter la découverte de l’offre.',
+            en: 'Create an online presence for commerce and make the store’s offerings easy to discover.',
+        },
+        built: {
+            fr: [
+                'Création d’un site e-commerce avec WordPress.',
+                'Mise en place d’une vitrine en ligne claire pour présenter l’offre.',
+                'Conception d’un parcours de consultation simple pour les visiteurs.',
+            ],
+            en: [
+                'Creation of an e-commerce website with WordPress.',
+                'A clear online storefront to present the available offering.',
+                'A straightforward browsing experience for visitors.',
+            ],
+        },
+        tech: ['WordPress'],
+        link: 'https://leon-shop.safarystore.com',
+        code: null,
+    },
+    {
+        id: 'klinatop',
+        number: '10',
+        color: '#00C2A8',
+        title: { fr: 'KlinaTop', en: 'KlinaTop' },
+        subtitle: {
+            fr: 'Gestion et suivi des présences',
+            en: 'Attendance management and tracking',
+        },
+        need: {
+            fr: 'Centraliser les informations de présence et fiabiliser le suivi des justificatifs.',
+            en: 'Centralize attendance information and make supporting documents easier to track reliably.',
+        },
+        built: {
+            fr: [
+                'Conception d’une solution numérique dédiée au suivi des présences.',
+                'Centralisation des informations pour faciliter leur consultation.',
+                'Prise en compte de la fiabilité des justificatifs dans le suivi.',
+            ],
+            en: [
+                'Design of a digital solution for attendance tracking.',
+                'Centralized information for easier access and review.',
+                'A focus on reliable tracking of supporting documents.',
+            ],
+        },
+        tech: ['React'],
+        link: 'https://klinatop.vercel.app',
+        code: null,
+    },
+    {
+        id: 'fadart-tech',
+        number: '11',
+        color: '#593C8F',
+        title: { fr: 'FAD’ART-TECH', en: 'FAD’ART-TECH' },
+        subtitle: {
+            fr: 'Entrepreneuriat, art, culture et technologies numériques',
+            en: 'Entrepreneurship, art, culture and digital technology',
+        },
+        need: {
+            fr: 'Imaginer des solutions numériques qui répondent aux enjeux des secteurs de l’art et de la culture.',
+            en: 'Explore digital solutions that address the needs of the art and culture sectors.',
+        },
+        built: {
+            fr: [
+                'Développement d’un projet entrepreneurial à la croisée de l’art, de la culture et du numérique.',
+                'Exploration de solutions digitales adaptées à ces secteurs.',
+                'Mobilisation de Laravel, Vue.js et Tailwind CSS.',
+            ],
+            en: [
+                'An entrepreneurial project at the intersection of art, culture and technology.',
+                'Exploration of digital solutions for these sectors.',
+                'Built with Laravel, Vue.js and Tailwind CSS.',
+            ],
+        },
+        tech: ['Laravel', 'Vue.js', 'Tailwind CSS'],
+        link: 'https://github.com/Sonia2002Noumon/fadArtTech',
+        code: null,
+    },
+    {
+        id: 'flappy-bird',
+        number: '12',
+        color: '#F72585',
+        title: { fr: 'Jeu Flappy Bird', en: 'Flappy Bird Game' },
+        subtitle: {
+            fr: 'Jeu développé en Java',
+            en: 'Game developed in Java',
+        },
+        need: {
+            fr: 'Mettre en pratique les fondamentaux de Java dans le développement d’un jeu interactif.',
+            en: 'Apply Java fundamentals to the development of an interactive game.',
+        },
+        built: {
+            fr: [
+                'Création d’une adaptation du principe de Flappy Bird.',
+                'Mise en œuvre de la logique et des interactions de jeu.',
+                'Développement en Java.',
+            ],
+            en: [
+                'Created an adaptation of the Flappy Bird gameplay.',
+                'Implemented game logic and player interactions.',
+                'Developed in Java.',
+            ],
+        },
+        tech: ['Java'],
+        link: null,
+        code: null,
+    },
+    {
+        id: 'portfolio-personnel',
+        number: '13',
+        color: '#3A86FF',
+        title: { fr: 'Portfolio personnel', en: 'Personal Portfolio' },
+        subtitle: {
+            fr: 'Présentation de projets avec React',
+            en: 'Project showcase built with React',
+        },
+        need: {
+            fr: 'Présenter mes projets et mon parcours dans un espace personnel accessible en ligne.',
+            en: 'Present projects and experience in a personal online space.',
+        },
+        built: {
+            fr: [
+                'Création d’un portfolio avec React pour mettre en valeur les projets.',
+                'Organisation des réalisations dans une présentation claire.',
+                'Utilisation de Git et GitHub pour le suivi du code.',
+            ],
+            en: [
+                'Built a React portfolio to showcase projects.',
+                'Organized work in a clear, easy-to-browse presentation.',
+                'Used Git and GitHub for source control.',
+            ],
+        },
+        tech: ['React', 'Git', 'GitHub'],
+        link: null,
+        code: null,
+    },
+    {
+        id: 'pixel-perfect',
+        number: '14',
+        color: '#219EBC',
+        title: { fr: 'Pixel Perfect', en: 'Pixel Perfect' },
+        subtitle: {
+            fr: 'Intégration web en HTML5 et CSS3',
+            en: 'Web implementation with HTML5 and CSS3',
+        },
+        need: {
+            fr: 'Reproduire une interface web avec une attention particulière à la fidélité visuelle.',
+            en: 'Recreate a web interface with close attention to visual accuracy.',
+        },
+        built: {
+            fr: [
+                'Structuration de l’interface avec HTML5.',
+                'Mise en forme et composition visuelle avec CSS3.',
+                'Travail précis sur les espacements, les couleurs et la typographie.',
+            ],
+            en: [
+                'Structured the interface with HTML5.',
+                'Styled and composed the layout with CSS3.',
+                'Focused on accurate spacing, colors and typography.',
+            ],
+        },
+        tech: ['HTML5', 'CSS3'],
+        link: 'https://github.com/BOyponty/Portfolio-pixelperfect',
         code: null,
     },
 ]; 
