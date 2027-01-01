@@ -28,6 +28,19 @@
 }
 .navbar__links a { position: relative; padding-block: 4px; }
 .navbar__links a:hover { color: var(--gold-dark); }
+.navbar__links a::after {
+  position: absolute;
+  right: 0;
+  bottom: -3px;
+  left: 0;
+  height: 2px;
+  background: var(--gold-dark);
+  content: '';
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s ease;
+}
+.navbar__links a.is-active::after { transform: scaleX(1); }
 
 .navbar__actions { display: flex; align-items: center; gap: 12px; }
 

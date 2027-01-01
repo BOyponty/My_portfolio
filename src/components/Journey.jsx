@@ -73,6 +73,7 @@ const EXPERIENCE = [
       points: [
         'Gestion et valorisation de collections artistiques.',
         'Sensibilisation à l’expérience visiteur.',
+        'conception des cartels et des expériences digitale pour les expositions.',
       ],
     },
     en: {

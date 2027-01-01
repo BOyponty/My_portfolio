@@ -206,7 +206,7 @@ export const projects = [
         id: 'connect4',
         number: '08',
         color: '#8338EC',
-        title: { fr: 'Connect-4', en: 'Connect-4' },
+        title: { fr: 'Jeu du Puissance 4', en: 'Connect Four' },
         subtitle: {
             fr: 'Jeu développé avec Raylib',
             en: 'Game built with Raylib',

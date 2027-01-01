@@ -17,10 +17,27 @@ export default function Navbar() {
   const t = translations[lang].nav;
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [activeSection, setActiveSection] = useState(NAV_ITEMS[0].id);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 20);
+    const onScroll = () => {
+      setScrolled(window.scrollY > 20);
+
+      const marker = window.innerHeight * 0.3;
+      let currentSection = NAV_ITEMS[0].id;
+
+      NAV_ITEMS.forEach(({ id }) => {
+        const section = document.getElementById(id);
+        if (section && section.getBoundingClientRect().top <= marker) {
+          currentSection = id;
+        }
+      });
+
+      setActiveSection(currentSection);
+    };
+
     window.addEventListener('scroll', onScroll);
+    onScroll();
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
@@ -36,7 +53,12 @@ export default function Navbar() {
         <ul className={`navbar__links ${open ? 'is-open' : ''}`}>
           {NAV_ITEMS.map((item) => (
             <li key={item.id}>
-              <a href={`#${item.id}`} onClick={closeMenu}>
+              <a
+                href={`#${item.id}`}
+                onClick={closeMenu}
+                className={activeSection === item.id ? 'is-active' : ''}
+                aria-current={activeSection === item.id ? 'location' : undefined}
+              >
                 {t[item.key]}
               </a>
             </li>
