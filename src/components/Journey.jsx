@@ -8,12 +8,12 @@ const EDUCATION = [
     fr: {
       title: 'Licence en Architecture Logicielle',
       place: 'ESGIS Bénin',
-      period: '2023 – 2026',
+      period: '2024 – 2027',
     },
     en: {
       title: 'Bachelor in Software Architecture',
       place: 'ESGIS Benin',
-      period: '2023 – 2026',
+      period: '2024 – 2027',
     },
   },
   {
@@ -26,6 +26,18 @@ const EDUCATION = [
       title: 'Bachelor in Art History (Digital Art)',
       place: 'FASH/UAC',
       period: '2020 – 2023',
+    },
+  },
+  {
+    fr: {
+      title: 'Baccalauréat, série D',
+      place: 'CEG 1 Godomey',
+      period: '2019 – 2020',
+    },
+    en: {
+      title: 'High School Diploma, Science track (D)',
+      place: 'CEG 1 Godomey',
+      period: '2019 – 2020',
     },
   },
 ];
@@ -57,7 +69,7 @@ const EXPERIENCE = [
     fr: {
       role: 'Expérience en environnement artistique et culturel',
       company: 'Atelier Coffi',
-      period: '2022 – 2023',
+      period: '2023 – 2024',
       points: [
         'Gestion et valorisation de collections artistiques.',
         'Sensibilisation à l’expérience visiteur.',
@@ -66,7 +78,7 @@ const EXPERIENCE = [
     en: {
       role: 'Experience in an artistic and cultural environment',
       company: 'Atelier Coffi',
-      period: '2022 – 2023',
+      period: '2023 – 2024',
       points: [
         'Management and promotion of art collections.',
         'Awareness of visitor experience.',
