@@ -15,13 +15,17 @@ export default function App() {
       <div id="top">
         <Navbar />
         <main>
-          <Hero />
-          <Statistics />
+          <div className="hero-overview">
+            <Hero />
+            <Statistics />
+          </div>
           <TechMarquee />
-          <Projects />
-          <Journey />
-          <Skills />
-          <Contact />
+          <div className="main-sections">
+            <Projects />
+            <Journey />
+            <Skills />
+            <Contact />
+          </div>
         </main>
         <Footer />
       </div>

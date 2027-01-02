@@ -47,7 +47,7 @@ export default function Navbar() {
     <nav className={`navbar ${scrolled ? 'navbar--scrolled' : ''}`} aria-label="Navigation principale">
       <div className="navbar__inner">
         <a href="#top" className="navbar__logo" onClick={closeMenu}>
-          FADOU Léon K.
+          <strong>FADOU</strong> Léon K.
         </a>
 
         <ul className={`navbar__links ${open ? 'is-open' : ''}`}>

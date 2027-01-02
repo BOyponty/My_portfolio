@@ -1,4 +1,4 @@
-import { FiArrowRight, FiDownload, FiGithub, FiLinkedin } from 'react-icons/fi';
+import { FiArrowRight, FiDownload } from 'react-icons/fi';
 import { useLang } from '../context/useLang';
 import { translations } from '../data/translations';
 import photo from '../assets/images/profile.jpeg';
@@ -25,24 +25,6 @@ export default function Hero() {
             </a>
             <a href={cvFile} download className="btn btn--ghost">
               {t.downloadCv} <FiDownload />
-            </a>
-            <a
-              href="https://github.com/BOyponty"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="GitHub"
-              className="icon-link"
-            >
-              <FiGithub />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/léon-fadou/"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="LinkedIn"
-              className="icon-link"
-            >
-              <FiLinkedin />
             </a>
           </div>
         </div>

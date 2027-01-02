@@ -27,7 +27,7 @@ export const projects = [
         tech: ['Tests fonctionnels', 'Documentation'],
         link: 'https://ehadj.cactuce.com',
         code: null,
-    },,
+    },
     {
         id: 'leon-shop',
         number: '02',
@@ -56,7 +56,7 @@ export const projects = [
         tech: ['WordPress'],
         link: 'https://leon-shop.safarystore.com',
         code: null,
-    },,
+    },
     {
         id: 'klinatop',
         number: '03',
@@ -85,7 +85,7 @@ export const projects = [
         tech: ['React'],
         link: 'https://klinatop.vercel.app',
         code: null,
-    },,
+    },
     {
         id: 'techstock',
         number: '04',
@@ -114,7 +114,7 @@ export const projects = [
         tech: ['Laravel', 'PHP', 'MySQL', 'Blade'],
         link: 'https://github.com/BOyponty/techstock.git',
         code: null,
-    },,
+    },
     {
         id: 'coffi',
         number: '05',
@@ -143,7 +143,7 @@ export const projects = [
         tech: ['Laravel', 'PHP', 'MySQL'],
         link: 'https://github.com/BOyponty/Les_Ateliers_Coffi',
         code: null,
-    },,
+    },
     {
         id: 'pendu',
         number: '06',
@@ -172,7 +172,7 @@ export const projects = [
         tech: ['Flutter', 'Dart'],
         link: 'https://github.com/BOyponty/Pendu_dart',
         code: null,
-    },,
+    },
     {
         id: 'cactuce',
         number: '07',
@@ -201,7 +201,7 @@ export const projects = [
         tech: ['HTML', 'CSS', 'JavaScript'],
         link: 'https://github.com/BOyponty/LandingPro',
         code: null,
-    },,
+    },
     {
         id: 'employes',
         number: '08',
@@ -230,7 +230,7 @@ export const projects = [
         tech: ['Laravel', 'PHP', 'MySQL'],
         link: 'https://github.com/Sonia2002Noumon/Clean-App',
         code: null,
-    },,
+    },
     {
         id: 'recettes',
         number: '09',
@@ -259,7 +259,7 @@ export const projects = [
         tech: ['Laravel', 'PHP', 'MySQL'],
         link: 'https://github.com/BOyponty/gestion-des-oeuvres',
         code: null,
-    },,
+    },
     {
         id: 'fadart-tech',
         number: '10',
@@ -288,7 +288,7 @@ export const projects = [
         tech: ['Laravel', 'Vue.js', 'Tailwind CSS'],
         link: 'https://github.com/Sonia2002Noumon/fadArtTech',
         code: null,
-    },,
+    },
     {
         id: 'pixel-perfect',
         number: '11',
@@ -317,7 +317,7 @@ export const projects = [
         tech: ['HTML5', 'CSS3'],
         link: 'https://github.com/BOyponty/Portfolio-pixelperfect',
         code: null,
-    },,
+    },
     {
         id: 'connect4',
         number: '12',
@@ -346,7 +346,7 @@ export const projects = [
         tech: ['C', 'Raylib'],
         link: null,
         code: null,
-    },,
+    },
     {
         id: 'flappy-bird',
         number: '13',
@@ -375,7 +375,7 @@ export const projects = [
         tech: ['Java'],
         link: null,
         code: null,
-    },,
+    },
     {
         id: 'portfolio-personnel',
         number: '14',
