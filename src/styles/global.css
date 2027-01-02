@@ -13,6 +13,7 @@
 
   --max-width: 1200px;
   --space-inline: clamp(16px, 3.5vw, 40px);
+  --nav-scroll-offset: 4.5rem;
   --radius: 999px;
   --radius-card: 18px;
   --shadow-soft: 0 8px 30px rgba(0, 0, 0, 0.06);
@@ -25,7 +26,7 @@
 *::before,
 *::after { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: var(--nav-scroll-offset); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -106,6 +107,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  min-height: 44px;
   padding: 13px 26px;
   border-radius: var(--radius);
   font-weight: 600;
@@ -135,7 +137,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 
 .btn--small { padding: 9px 18px; font-size: 0.85rem; }
-.btn--tiny { padding: 7px 14px; font-size: 0.8rem; background: var(--grey-light); }
+.btn--tiny { min-height: 44px; padding: 7px 14px; font-size: 0.8rem; background: var(--grey-light); }
 
 /* ---------- Tags & badges ---------- */
 .tag,
